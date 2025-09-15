@@ -1,5 +1,5 @@
 **Guía adoptada:** PEP 8 + convenciones del ecosistema Django  
-**Herramientas recomendadas:** `black`, `isort`, `flake8`, `pytest` (opcional), Conventional Commits
+**Herramientas a utilizar para análisis estático del código:** `black`, `flake8`
 
 ---
 
@@ -8,7 +8,6 @@
 - **Funciones y variables:** `snake_case` (`get_top_sellers`, `unit_price`)
 - **Constantes:** `UPPER_SNAKE`
 - **Archivos y módulos:** `snake_case.py`
-- **Ramas Git:** `feat/<area>-<issue>`, `fix/<area>-<issue>`
 
 ## Estilo de código
 - Máx. línea: **100** caracteres
