@@ -2,11 +2,12 @@
 
 ## 1) Repositorio público creado
 - **Nombre del repo:** `ProjectCECILIA`
-- **URL:** <URL_DEL_REPO>
+- **URL del documento entregable:** https://eafit-my.sharepoint.com/:w:/g/personal/sduranf_eafit_edu_co/ERIC_MNYBehLmhnXoy4StNUBD_59e_89Tse0oaQHI0OYpA?e=Q0Fhep
 - **Protecciones de rama:**  
   - `main`: protegida (PR + 1 review mínimo)
   - `developmentJuanSimon`: integración
-- **Convención de ramas:** `feat/<área>-<issue>`, `fix/<área>-<issue>`, `chore/<área>-<issue>`
+  - `developmentThomas`: integración
+- **Convención de ramas:** Hay una rama por desarrollador en las cuales cada desarrollador crea las funcionalidades que les corresponde desarrollar repartidas previamente por el arquitecto.
 
 ---
 
