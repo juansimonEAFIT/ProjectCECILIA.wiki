@@ -13,3 +13,10 @@ A continuación se listan las 2 funcionalidades “no CRUD tradicional”, con a
 - **Archivo (helper):** `/items/views.py`
 - **Función:** `pedido_recibo_pdf(request, pedido_id)`
 - **Notas:** Como prerrequisito estar loggeado con una cuenta tipo Cliente, agregar por lo menos 1 item al carrito y darle comprar, automáticamente se generará el recibo de la compra, para descargar inmediatamente o revisar en el historial de compras.
+
+## 3) Sistema completo de filtración de items
+- **Ruta:** `/items/`
+- **Archivo:** `/items/views.py`
+- **Función:** `item_list(request)`
+Notas: Permite a cualquier usuario filtrar los ítems disponibles según diferentes criterios como nombre, categoría, precio, color, entre otros.
+
