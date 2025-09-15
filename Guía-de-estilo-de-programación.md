@@ -1,5 +1,3 @@
-# Guía de estilo de programación
-
 **Guía adoptada:** PEP 8 + convenciones del ecosistema Django  
 **Herramientas recomendadas:** `black`, `isort`, `flake8`, `pytest` (opcional), Conventional Commits
 
