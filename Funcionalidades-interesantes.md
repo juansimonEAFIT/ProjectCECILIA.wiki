@@ -18,5 +18,5 @@ A continuación se listan las 2 funcionalidades “no CRUD tradicional”, con a
 - **Ruta:** `/items/`
 - **Archivo:** `/items/views.py`
 - **Función:** `item_list(request)`
-Notas: Permite a cualquier usuario filtrar los ítems disponibles según diferentes criterios como nombre, categoría, precio, color, entre otros.
+- **Nota:** Permite a cualquier usuario filtrar los ítems disponibles según diferentes criterios como nombre, categoría, precio, color, entre otros.
 
