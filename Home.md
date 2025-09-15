@@ -27,6 +27,7 @@ Cuando se confirma la compra, el pedido se envía automáticamente a una **empre
 
 ## Navegación del Wiki
 - ➤ **[Entregable](Entregable)**  
+- ➤ **[Diagramas](Diagramas)**
 - ➤ **[Guía de estilo de programación](Guía-de-estilo-de-programación)**  
 - ➤ **[Reglas de programación](Reglas-de-programación)**  
 - ➤ **[Funcionalidades interesantes](Funcionalidades-interesantes)**  
