@@ -1,5 +1,3 @@
-# Funcionalidades interesantes (4)
-
 A continuación se listan las 4 funcionalidades “no CRUD tradicional”, con archivo y **línea exacta** donde inicia la implementación.  
 > Tras mergear a `main`, actualiza el enlace permanente (permalink) al archivo en GitHub y la línea.
 
