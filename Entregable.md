@@ -7,7 +7,7 @@
   - `main`: protegida (PR + 1 review mínimo)
   - `developmentJuanSimon`: integración
   - `developmentThomas`: integración
-  - `developmentThomas`: integración
+  - `developmentSebas`: integración
 
 - **Convención de ramas:** Hay una rama por desarrollador en las cuales cada desarrollador crea las funcionalidades que les corresponde desarrollar repartidas previamente por el arquitecto.
 
